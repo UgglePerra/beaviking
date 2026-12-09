@@ -233,4 +233,33 @@ export default function Valpar() {
         <br />
         <br />
         <a href="https://www.bbhc.se/kopa-hund/">
-       
+          https://www.bbhc.se/kopa-hund/
+        </a>
+      </div>
+
+      {img_maker(img1)}
+
+      <div className="space-between-imgs"></div>
+
+      {img_maker(img5)}
+
+      <div className="space-between-imgs"></div>
+
+      {img_maker(img6)}
+
+      <div className="space-between-imgs"></div>
+
+      {img_maker(img7)}
+
+      <div className="space-between-imgs"></div>
+
+      {img_maker(img8)}
+
+      <div className="space-between-imgs"></div>
+
+      <div className="dog-image">
+        <ImageSliderAuto images={images} />
+      </div>
+    </div>
+  );
+}

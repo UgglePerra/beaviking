@@ -13,6 +13,7 @@ import img13 from "../imgs/valpar/img13.jpeg";
 import img14 from "../imgs/valpar/img14.jpeg";
 import img15 from "../imgs/valpar/img15.jpeg";
 import img16 from "../imgs/valpar/img16.jpeg";
+import img17 from "../imgs/valpar/img17.jpeg";
 import simg1 from "../imgs/valpar/simg1.jpeg";
 import simg2 from "../imgs/valpar/simg2.jpeg";
 import simg3 from "../imgs/valpar/simg3.jpeg";
@@ -130,10 +131,10 @@ export default function Valpar() {
     " är en ljuvlig liten tik som snart är redo att flytta till sin familj. Hon är glad, pigg och framåt, älskar att pussas! En trygg tjej! Minnie är en duktig mamma som pysslar om henne. Hennes föräldrar har underbara och kärleksfulla temperament. De är hälsoundersökta utan anmärkning och är utställda med fina resultat. Är du intresserad av Estella så hör av dig till ";
 
   const svt10 =
-    " är en nyfiken glad och trygg kille som snart är redo att flytta till sin familj. Han älskar att mysa i knät, leka och är en liten ordningspolis som säger till sina syskon om de bråkar - ett typiskt Havanais drag! Minnie är en duktig mamma som pysslar om honom. Hans föräldrar har underbara och kärleksfulla temperament. De är hälsoundersökta utan anmärkning och är utställda med fina resultat. Är du intresserad av Éomer så hör av dig till ";
+    " är en glad, trygg och ljuvlig liten valp som är redo att flytta till sin familj nu eller enligt överenskommelse. Han är mjuk i sitt temperament, älskar att mysa i knät, lekfull o med en lovande päls. Han går med ut i trädgården och kommer på inkallning. Hans föräldrar har underbara kärleksfulla temperament. Föräldrarna och generationerna bakom är hälsoundersökta utan anmärkning, inavelsgraden är 0%. De är utställda med fina resultat och är champions. Du får med valppaket som ger er en bra start och vi finns som stöd. Elrond säljs med bibehållen avelsrätt, vi söker ett hem med intresse för pälsvård i Göteborgsområdet. Är du intresserad av Elrond så hör av dig till ";
 
   const ent10 =
-    " är en nyfiken glad och trygg kille som snart är redo att flytta till sin familj. Han älskar att mysa i knät, leka och är en liten ordningspolis som säger till sina syskon om de bråkar - ett typiskt Havanais drag! Minnie är en duktig mamma som pysslar om honom. Hans föräldrar har underbara och kärleksfulla temperament. De är hälsoundersökta utan anmärkning och är utställda med fina resultat. Är du intresserad av Éomer så hör av dig till ";
+    " är en glad, trygg och ljuvlig liten valp som är redo att flytta till sin familj nu eller enligt överenskommelse. Han är mjuk i sitt temperament, älskar att mysa i knät, lekfull o med en lovande päls. Han går med ut i trädgården och kommer på inkallning. Hans föräldrar har underbara kärleksfulla temperament. Föräldrarna och generationerna bakom är hälsoundersökta utan anmärkning, inavelsgraden är 0%. De är utställda med fina resultat och är champions. Du får med valppaket som ger er en bra start och vi finns som stöd. Elrond säljs med bibehållen avelsrätt, vi söker ett hem med intresse för pälsvård i Göteborgsområdet. Är du intresserad av Elrond så hör av dig till ";
 
   return (
     <div className="gallery-page">
@@ -141,10 +142,10 @@ export default function Valpar() {
         <h1>{language === "sv" ? "Valpar" : "Puppies"}</h1>
 
       
-        {img_maker(img15)}
+        {img_maker(img17)}
 
         <div className="text-under-img">
-          <strong>Éomer</strong>
+          <strong>Elrond</strong>
           {language === "sv" ? svt10 : ent10}
           <span style={{ color: "blue", textDecoration: "underline" }}>
             be.a.viking.kennel@gmail.com

@@ -52,7 +52,7 @@ export default function Valpar() {
     simg10,
     simg11,
     simg12,
-    simg13,
+    simg13
   ];
 
   const top_images = [
@@ -61,7 +61,8 @@ export default function Valpar() {
     simg16,
     simg17,
     simg18,
-    simg19
+    simg19,
+    img17
   ]
 
   const language = useSelector((state) => state.language.language);
@@ -140,17 +141,6 @@ export default function Valpar() {
     <div className="gallery-page">
       <>
         <h1>{language === "sv" ? "Valpar" : "Puppies"}</h1>
-
-      
-        {img_maker(img17)}
-
-        <div className="text-under-img">
-          <strong>Elrond</strong>
-          {language === "sv" ? svt10 : ent10}
-          <span style={{ color: "blue", textDecoration: "underline" }}>
-            be.a.viking.kennel@gmail.com
-          </span>
-        </div>
 
         <div className="dog-image">
         <ImageSliderAuto images={top_images} />

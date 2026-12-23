@@ -160,15 +160,21 @@ export default function Nyheter() {
 
   const ent23 = "We have puppies!! Find out more under Puppies!";
 
+  const svt24 = "Nu har alla valpar flyttat till sina familjer!"
+
+  const ent24 = "Nu har alla valpar flyttat till sina familjer!"
+
   return (
     <div className="gallery-page">
       <>
         <h1>{language === "sv" ? "Nyheter" : "News"}</h1>
 
         <div className="text-over-img">
-          <span style={{ fontSize: "24px", fontWeight: "bold" }}>
-            {language === "sv" ? svt23 : ent23}
-          </span>
+          <h3>
+            {language === "sv" ? "December 2026" : "December 2026"}
+          </h3>
+          {language === "sv" ? svt24 : ent24}
+          
         </div>
 
         {img_maker(img13)}

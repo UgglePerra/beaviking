@@ -112,10 +112,6 @@ export default function Valkommen() {
         {language === "sv" ? svt3 : ent3}
         <br />
         <br />
-        <span style={{ fontSize: "24px", fontWeight: "bold" }}>
-          {language === "sv" ? svt4 : ent4}
-        </span>
-        <br />
         <br />
         {img_maker(img11)}
         {img_maker(img12)}
